@@ -10,6 +10,10 @@ Application  FastAPI pour renvoyer les headers sur l'endpoint `/ping` et retourn
 ## Endpoints
 
 - `GET /ping` : renvoie les headers de la requête en JSON.
+- `GET /stats` : renvoie les stats de l'instance de l'API () :
+    - nb_requests: The total number of requests received by the API instance.  
+    - uptime: The duration since the API instance started.  
+    - instance_id: The unique identifier of the API instance.  
 - `GET|POST|PUT|DELETE|PATCH /{path}` : renvoie une réponse 404 pour toute autre route.
 
 ## Exécution
@@ -34,3 +38,7 @@ python run.py
 4. Accéder à l'API :
 
 - `http://127.0.0.1:8000/ping`
+
+4. Accéder à la doc de l'API :
+
+- `http://127.0.0.1:8000/docs`
