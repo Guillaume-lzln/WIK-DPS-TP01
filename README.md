@@ -14,10 +14,10 @@ Application  FastAPI pour renvoyer les headers sur l'endpoint `/ping` et retourn
 
 ## Exécution
 
-1. Installer les dépendances :
+1. Installer les dépendances depuis `requirements.txt` :
 
 ```bash
-pip install fastapi uvicorn
+pip install -r requirements.txt
 ```
 
 2. Configuration de l'application 

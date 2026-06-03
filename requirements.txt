@@ -1,0 +1,2 @@
+fastapi=0.136.x
+uvicorn=0.48.x
