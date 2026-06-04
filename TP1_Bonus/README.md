@@ -6,11 +6,12 @@ Application  FastAPI pour renvoyer les headers sur l'endpoint `/ping` et retourn
 
 - `app.py` : l'API avec FastAPI.
 - `run.py` : démarrage avec uvicorn.
+- `requirements.txt` : dépendances Python.
 
 ## Endpoints
 
 - `GET /ping` : renvoie les headers de la requête en JSON.
-- `GET /stats` : renvoie les stats de l'instance de l'API () :
+- `GET /stats` : renvoie les stats de l'instance de l'API :
     - nb_requests: The total number of requests received by the API instance.  
     - uptime: The duration since the API instance started.  
     - instance_id: The unique identifier of the API instance.  
@@ -38,6 +39,7 @@ python run.py
 4. Accéder à l'API :
 
 - `http://127.0.0.1:8000/ping`
+- `http://localhost:8080/stats`
 
 4. Accéder à la doc de l'API :
 
